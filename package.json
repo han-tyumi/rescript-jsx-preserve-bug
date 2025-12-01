@@ -1,0 +1,7 @@
+{
+  "name": "preserve-bug",
+  "type": "module",
+  "devDependencies": {
+    "rescript": "^12.0.0"
+  }
+}
